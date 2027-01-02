@@ -2,7 +2,7 @@
 
 **A cosy, lamp-lit teddy bear world where friends meet up, dress up and play together. In development for iPhone.**
 
-![The town square, with the great oak, the restaurant and the boutique](images/town-square.jpg)
+![The town square at dusk: the great oak, the restaurant, and friends by the fountain](images/town-square.jpg)
 
 Wander through town, share pancakes at the Honeybee Cafe, curl up in the library, race down the ski hill or dance the night away at the discotheque.
 
@@ -23,11 +23,9 @@ Wander through town, share pancakes at the Honeybee Cafe, curl up in the library
 - Decorating is done by hand now: drag the couch where you want it
 - For families: a grown-up check, "Delete my bear" inside the game, and a [privacy policy](PRIVACY.md) in plain words
 
-![Six new haircuts](images/barber.jpg)
+![Two friends riding the chairlift past the ski lodge](images/chairlift.gif)
 
-![Two bears on the chairlift](images/chairlift.jpg)
-
-![Eight new dishes at Chez Miel](images/chez-miel-dishes.jpg)
+![Gowns, pearls, scarves and hairstyles from the clothing magazine](images/wardrobe.jpg)
 
 ### 30 December 2026: the first full version
 
@@ -35,21 +33,17 @@ Wander through town, share pancakes at the Honeybee Cafe, curl up in the library
 - Bears walk with proper front, side and back views
 - Each bear has its own player card, set on a quilt from my own artwork
 
-![Bears dancing at the discotheque](images/disco-dance.gif)
-
 ## A look around
 
-| Honeybee Cafe | Library |
+| The ski hill | The pier |
 |:---:|:---:|
-| ![Honeybee Cafe](images/honeybee-cafe.jpg) | ![Library](images/library.jpg) |
-| **Canal Street** | **Downtown** |
-| ![Canal Street](images/canal-street.jpg) | ![Downtown](images/downtown.jpg) |
-| **Ski Village** | **Honey Cove** |
-| ![Ski Village](images/ski-village.jpg) | ![Honey Cove](images/honey-cove.jpg) |
-| **Boutique** | **Restaurant** |
-| ![Boutique](images/boutique.jpg) | ![Restaurant](images/restaurant.jpg) |
-| **The home catalogue** | **Glimmer Cave** |
-| ![A page of the home catalogue: the Cream Room](images/cream-room.jpg) | ![Glimmer Cave](images/glimmer-cave.jpg) |
+| ![The ski hill, with a hot cocoa hut and the chairlift](images/ski-hill.jpg) | ![The pier at sunset, with two friends on the Ferris wheel](images/pier.jpg) |
+| **The disco lounge** | **The pottery studio** |
+| ![The disco lounge, with a round orange couch and a jukebox](images/disco-lounge.jpg) | ![Three friends at the pottery wheels](images/pottery-studio.jpg) |
+
+**The pizza kitchen**, where the customers have opinions:
+
+![Making pizzas against the clock](images/pizza-kitchen.jpg)
 
 ## Progress
 
